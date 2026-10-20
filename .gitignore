@@ -1,0 +1,28 @@
+node_modules/
+dist/
+.env
+.env.local
+.DS_Store
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.eslintcache
+
+# Never publish: real former-employer (NDA) screenshots and retired material
+project-img/
+_archive/
+# Design reference clips (third-party videos)
+vdo-Template/
+# Local Claude Code settings
+.claude/settings.local.json
+# Local-only AI/agent docs (mention former employer & private paths; repo is public)
+CLAUDE.md
+AGENTS.md
+INDEX.md
+.claude/

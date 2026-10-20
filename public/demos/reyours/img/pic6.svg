@@ -1,0 +1,13 @@
+<svg width="400" height="400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fecaca;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fca5a5;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#grad6)"/>
+  <path d="M 200 80 C 240 80 270 110 270 150 C 270 190 200 260 200 260 C 200 260 130 190 130 150 C 130 110 160 80 200 80 Z" fill="#ef4444"/>
+  <circle cx="200" cy="140" r="20" fill="#fca5a5"/>
+  <text x="200" y="320" font-size="48" text-anchor="middle" fill="#ef4444">💕</text>
+  <text x="200" y="360" font-size="20" text-anchor="middle" fill="#666">รูปที่ 6</text>
+</svg>
