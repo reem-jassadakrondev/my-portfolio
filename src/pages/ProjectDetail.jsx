@@ -60,7 +60,7 @@ export function ProjectDetail() {
               {project.nda && (
                 <span className="kicker">
                   <Lock className="w-3 h-3" />
-                  NDA · Anonymized
+                  {t('projectDetail.ndaBadge')}
                 </span>
               )}
             </div>
@@ -173,7 +173,7 @@ export function ProjectDetail() {
           >
             <h2 className="text-3xl font-semibold text-ink-2 mb-4 tracking-tight">{t('projectDetail.overview')}</h2>
             <p className="text-body-lg text-text-soft leading-[1.7]">
-              {getLocalizedValue(project.shortDescription, lang)}
+              {getLocalizedValue(project.overview ?? project.shortDescription, lang)}
             </p>
           </motion.div>
 

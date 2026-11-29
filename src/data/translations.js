@@ -35,7 +35,7 @@ export const translations = {
     work: {
       kicker: "Selected work",
       title: "Systems delivered",
-      subtitle: "Two demos you can try now, plus case studies from systems running in a real factory.",
+      subtitle: "A live demo you can try now, plus interactive re-creations of systems running in a real factory.",
       demoSticker: "Try it now",
       demoKicker: "Live demo · Ready-to-use product",
       pinLabel: "Owner PIN",
@@ -78,7 +78,7 @@ export const translations = {
           name: "Internal business system",
           price: "35,000",
           unit: "THB",
-          desc: "Custom system for purchasing, stock or approvals.",
+          desc: "Custom system for purchasing, stock, repair requests or approvals.",
           items: ["Workflow & multi-level approval", "Connect ERP / Excel / LINE", "User training & handover", "Quote after scoping"]
         },
         {
@@ -165,6 +165,7 @@ export const translations = {
     },
     projectDetail: {
       backBtn: "Back to projects",
+      ndaBadge: "NDA · Anonymized",
       overview: "Overview",
       problem: "The problem",
       solution: "The solution",
@@ -203,7 +204,7 @@ export const translations = {
         accent: "ให้เป็นระบบ",
         line2: "ที่ทีมคุณใช้ได้จริง"
       },
-      subheadline: "ประสบการณ์ 5 ปี พัฒนาและดูแลระบบภายในโรงงานกว่า 12 ระบบ — จัดซื้อ การผลิต ขนส่ง HR เชื่อมต่อ ERP และ LINE ใช้งานจริง 24/7 พร้อมพัฒนาระบบให้ธุรกิจ SME",
+      subheadline: "ประสบการณ์ 5 ปี พัฒนาและดูแลระบบภายในโรงงานกว่า 12 ระบบ — จัดซื้อ การผลิต ขนส่ง HR เชื่อมต่อ ERP และ LINE ใช้งานจริง 24/7 วันนี้รับทำระบบแบบเดียวกันให้ร้านค้าและธุรกิจ SME",
       cta: {
         primary: "ปรึกษาฟรี",
         secondary: "ดูผลงาน"
@@ -221,7 +222,7 @@ export const translations = {
     work: {
       kicker: "ผลงาน",
       title: "ระบบที่เคยพัฒนา",
-      subtitle: "Demo ที่ทดลองใช้ได้ทันที และ Case Study จากระบบที่ใช้งานจริงในโรงงาน",
+      subtitle: "Demo ที่ทดลองใช้ได้ทันที และหน้าจอจำลองจากระบบที่ใช้งานจริงในโรงงาน กดลองได้ทุกขั้นตอน",
       demoSticker: "ทดลองใช้ได้",
       demoKicker: "Live Demo · ระบบพร้อมใช้งาน",
       pinLabel: "รหัสเจ้าของร้าน",
@@ -264,7 +265,7 @@ export const translations = {
           name: "ระบบภายในองค์กร",
           price: "35,000",
           unit: "บาท",
-          desc: "ระบบเฉพาะสำหรับจัดซื้อ สต็อก หรือการอนุมัติ",
+          desc: "ระบบเฉพาะสำหรับจัดซื้อ สต็อก แจ้งซ่อม หรืองานอนุมัติ",
           items: ["Workflow & อนุมัติหลายขั้น", "เชื่อม ERP / Excel / LINE", "สอนใช้งาน & ส่งมอบ", "ประเมินราคาหลังคุยขอบเขต"]
         },
         {
@@ -351,6 +352,7 @@ export const translations = {
     },
     projectDetail: {
       backBtn: "กลับไปหน้าผลงาน",
+      ndaBadge: "NDA · ปิดบังข้อมูลแล้ว",
       overview: "ภาพรวม",
       problem: "ปัญหา",
       solution: "แนวทางแก้ไข",
