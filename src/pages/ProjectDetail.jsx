@@ -1,3 +1,4 @@
+import { DemoAccess } from '../components/DemoAccess'
 import { useParams, Link } from 'react-router-dom'
 import { useLanguage } from '../hooks/useLanguage'
 import { TechBadge } from '../components/TechBadge'
@@ -5,7 +6,7 @@ import { projects } from '../data/projects'
 import { getLocalizedValue } from '../utils/helpers'
 import { motion } from 'framer-motion'
 import { ContactSection } from '../sections/ContactSection'
-import { ArrowLeft, ArrowUpRight, Github, KeyRound, Lock, Sparkles, Target, Zap, Calendar, Briefcase, Building2 } from 'lucide-react'
+import { ArrowLeft, ArrowUpRight, Github, Lock, Sparkles, Target, Zap, Calendar, Briefcase, Building2 } from 'lucide-react'
 import { MockSwitcher } from '../components/mocks/MockSwitcher'
 import { DemoSwitcher } from '../components/demos/DemoSwitcher'
 
@@ -95,12 +96,7 @@ export function ProjectDetail() {
                     {t('work.viewCode')}
                   </a>
                 )}
-                {project.demoPin && (
-                  <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-bg-tint border border-dashed border-border text-xs font-medium text-ink">
-                    <KeyRound className="w-3.5 h-3.5 text-accent" />
-                    {t('work.pinLabel')}: <span className="font-mono">{project.demoPin}</span>
-                  </span>
-                )}
+                <DemoAccess project={project} />
               </div>
             )}
 

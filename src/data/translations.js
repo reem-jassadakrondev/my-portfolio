@@ -37,8 +37,11 @@ export const translations = {
       title: "Systems delivered",
       subtitle: "Two demos you can try now, plus case studies from systems running in a real factory.",
       demoSticker: "Try it now",
-      demoKicker: "Live demo · Personal project",
+      demoKicker: "Live demo · Ready-to-use product",
       pinLabel: "Owner PIN",
+      loginLabel: "Demo login",
+      loginEmail: "Email",
+      loginPassword: "Password",
       tryDemo: "Open demo",
       demoSoon: "Demo link coming soon",
       viewCode: "Source code",
@@ -86,7 +89,7 @@ export const translations = {
           items: ["Server care & backups", "Minor fixes each month", "Priority response", "Monthly health check"]
         }
       ],
-      note: "Payment: 30–50% upfront · 50% on delivery · Full source code handed over.",
+      note: "30–50% deposit to start · balance on delivery · 1-month free bug-fix warranty",
       cta: "Get a free quote"
     },
     process: {
@@ -113,6 +116,7 @@ export const translations = {
       ],
       timelineTitle: "Experience",
       timeline: [
+        { period: "2026 – now", role: "Freelance Full Stack Developer", org: "POS & back-office systems for shops and SMEs" },
         { period: "2021 – 2026", role: "Full Stack Developer (IT & Programmer)", org: "GYPMAN TECH Co., Ltd." },
         { period: "2020", role: "Freelance UX/UI Designer", org: "DigitalStoreMesh" },
         { period: "2019 – 2020", role: "Full Stack Intern", org: "Zincode Technologies" }
@@ -130,8 +134,8 @@ export const translations = {
       lineCta: "Add on LINE",
       lineFloat: "Chat on LINE",
       email: "jassadakron.dev@gmail.com",
-      phone: "+66 96-268-1285",
-      phoneTel: "+66962681285",
+      phone: "+66 80-843-4038",
+      phoneTel: "+66808434038",
       location: "Samut Prakan, Thailand (UTC+7)",
       linkedin: "https://www.linkedin.com/in/jedsadakron-reongjinda",
       github: "https://github.com/reem-jassadakrondev",
@@ -155,7 +159,9 @@ export const translations = {
       viewDemo: "View project",
       caseStudy: "Case study",
       liveDemo: "Live demo",
-      tryDemo: "Interactive demo"
+      tryDemo: "Interactive demo",
+      labTitle: "Try the screens",
+      labSubtitle: "Interactive re-creations of systems I built, with fake data. Click through the real workflow."
     },
     projectDetail: {
       backBtn: "Back to projects",
@@ -169,7 +175,7 @@ export const translations = {
       year: "Year",
       domain: "Domain",
       privacy: "Business data is anonymized and the UI shown is a synthetic mock-up with demo data, to protect former-employer confidentiality.",
-      demoPrivacy: "Personal project. Demo data is stored in your browser only.",
+      demoPrivacy: "Our own product. The demo uses sample data, stored in your browser only.",
       demoTitle: "Try the interactive demo"
     },
     notFound: {
@@ -217,8 +223,11 @@ export const translations = {
       title: "ระบบที่เคยพัฒนา",
       subtitle: "Demo ที่ทดลองใช้ได้ทันที และ Case Study จากระบบที่ใช้งานจริงในโรงงาน",
       demoSticker: "ทดลองใช้ได้",
-      demoKicker: "Live Demo · โปรเจกต์ส่วนตัว",
+      demoKicker: "Live Demo · ระบบพร้อมใช้งาน",
       pinLabel: "รหัสเจ้าของร้าน",
+      loginLabel: "บัญชีทดลอง",
+      loginEmail: "อีเมล",
+      loginPassword: "รหัสผ่าน",
       tryDemo: "เปิด Demo",
       demoSoon: "ลิงก์ Demo เร็วๆ นี้",
       viewCode: "ดูโค้ด",
@@ -255,7 +264,7 @@ export const translations = {
           name: "ระบบภายในองค์กร",
           price: "35,000",
           unit: "บาท",
-          desc: "ระบบเฉพาะสำหรับจัดซื้อ สต๊อก หรือการอนุมัติ",
+          desc: "ระบบเฉพาะสำหรับจัดซื้อ สต็อก หรือการอนุมัติ",
           items: ["Workflow & อนุมัติหลายขั้น", "เชื่อม ERP / Excel / LINE", "สอนใช้งาน & ส่งมอบ", "ประเมินราคาหลังคุยขอบเขต"]
         },
         {
@@ -266,7 +275,7 @@ export const translations = {
           items: ["ดูแลเซิร์ฟเวอร์ & สำรองข้อมูล", "แก้ไขเล็กน้อยรายเดือน", "ตอบกลับเร่งด่วน", "ตรวจสอบระบบรายเดือน"]
         }
       ],
-      note: "ชำระ 30–50% ก่อนเริ่มงาน · 50% เมื่อส่งมอบ · ส่งมอบ Source code ทั้งหมด",
+      note: "มัดจำ 30–50% ก่อนเริ่มงาน · ชำระส่วนที่เหลือเมื่อส่งมอบ · รับประกันแก้บั๊กฟรี 1 เดือน",
       cta: "ขอใบเสนอราคาฟรี"
     },
     process: {
@@ -293,6 +302,7 @@ export const translations = {
       ],
       timelineTitle: "ประสบการณ์",
       timeline: [
+        { period: "2569 – ปัจจุบัน", role: "Freelance Full Stack Developer", org: "รับทำระบบ POS และระบบหลังบ้านให้ร้านค้าและ SME" },
         { period: "2564 – 2569", role: "Full Stack Developer (IT & Programmer)", org: "บริษัท ยิปมั่นเทค จำกัด" },
         { period: "2563", role: "Freelance UX/UI Designer", org: "DigitalStoreMesh" },
         { period: "2562 – 2563", role: "Full Stack Intern", org: "Zincode Technologies" }
@@ -310,8 +320,8 @@ export const translations = {
       lineCta: "แอด LINE",
       lineFloat: "ทักไลน์ ประเมินราคาฟรี",
       email: "jassadakron.dev@gmail.com",
-      phone: "096-268-1285",
-      phoneTel: "+66962681285",
+      phone: "080-843-4038",
+      phoneTel: "+66808434038",
       location: "สมุทรปราการ (UTC+7)",
       linkedin: "https://www.linkedin.com/in/jedsadakron-reongjinda",
       github: "https://github.com/reem-jassadakrondev",
@@ -335,7 +345,9 @@ export const translations = {
       viewDemo: "ดูรายละเอียด",
       caseStudy: "Case Study",
       liveDemo: "Live Demo",
-      tryDemo: "มี Demo ให้ลอง"
+      tryDemo: "มี Demo ให้ลอง",
+      labTitle: "ทดลองใช้หน้าจอจำลอง",
+      labSubtitle: "หน้าจอจำลองจากระบบที่เคยพัฒนาจริง ใช้ข้อมูลสมมติ กดทำงานตามขั้นตอนจริงได้ทุกปุ่ม"
     },
     projectDetail: {
       backBtn: "กลับไปหน้าผลงาน",
@@ -349,7 +361,7 @@ export const translations = {
       year: "ปี",
       domain: "ประเภทงาน",
       privacy: "ข้อมูลทางธุรกิจถูกปิดบัง และหน้าจอที่แสดงเป็น Mock UI ด้วยข้อมูลจำลอง เพื่อปกป้องข้อมูลภายในของบริษัทเดิม",
-      demoPrivacy: "โปรเจกต์ส่วนตัว ข้อมูลใน Demo เก็บไว้ในเบราว์เซอร์ของคุณเท่านั้น",
+      demoPrivacy: "ระบบของเราเอง Demo ใช้ข้อมูลตัวอย่าง และเก็บไว้ในเบราว์เซอร์ของคุณเท่านั้น",
       demoTitle: "ลองใช้ Demo"
     },
     notFound: {

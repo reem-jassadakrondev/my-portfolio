@@ -1,12 +1,12 @@
 import { useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { Link } from 'react-router-dom'
-import { ArrowRight, Factory, FileText, MessageSquare, Truck } from 'lucide-react'
+import { ArrowRight, CalendarDays, HardHat, Ship, ClipboardList, Factory, FileText, MessageSquare, ScanLine, Truck, Wrench } from 'lucide-react'
 import { useLanguage } from '../hooks/useLanguage'
 import { getLocalizedValue } from '../utils/helpers'
 import { DemoSwitcher } from '../components/demos/DemoSwitcher'
 
-const icons = { 'pr-tracker': FileText, 'steel-trace': Factory, 'transport-bid': Truck, 'line-notify': MessageSquare }
+const icons = { 'pr-tracker': FileText, 'steel-trace': Factory, 'transport-bid': Truck, 'line-notify': MessageSquare, 'maint-repair': Wrench, 'wms-scan': ScanLine, 'store-req': ClipboardList, 'leave-ot': CalendarDays, 'field-install': HardHat, 'export-docs': Ship }
 
 // Tabbed playground of the interactive case-study re-creations
 export function CaseDemoLab({ projects }) {

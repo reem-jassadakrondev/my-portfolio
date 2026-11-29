@@ -1,10 +1,11 @@
 import { motion, useMotionValue, useSpring, useTransform } from 'framer-motion'
 import { Link } from 'react-router-dom'
-import { ArrowRight, ArrowUpRight, Github, KeyRound, Sparkles } from 'lucide-react'
+import { ArrowRight, ArrowUpRight, Github, Sparkles } from 'lucide-react'
 import { useLanguage } from '../hooks/useLanguage'
 import { projects } from '../data/projects'
 import { getLocalizedValue } from '../utils/helpers'
 import { CaseDemoLab } from './CaseDemoLab'
+import { DemoAccess } from '../components/DemoAccess'
 import { SectionHeading } from '../components/SectionHeading'
 
 // Screenshot in a browser frame that tilts slightly toward the cursor
@@ -89,12 +90,7 @@ function DemoShowcase({ project, flip = false }) {
           ))}
         </div>
 
-        {project.demoPin && (
-          <p className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-bg-soft border border-dashed border-border text-xs font-medium text-ink mb-6">
-            <KeyRound className="w-3.5 h-3.5 text-accent" />
-            {t('work.pinLabel')}: <span className="font-mono">{project.demoPin}</span>
-          </p>
-        )}
+        <DemoAccess project={project} className="mb-6" />
 
         <div className="flex flex-wrap gap-3">
           {project.liveUrl ? (

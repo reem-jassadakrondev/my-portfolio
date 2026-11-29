@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { Check, ChevronRight, UploadCloud, Loader2, Search } from 'lucide-react'
 import { DemoFrame, thTime } from './DemoFrame'
+import { PrCreatePanel } from './PrCreatePanel'
 import { prActions, prDepartments, prSeed, prSteps } from '../../data/gmDemos'
 
 const badgeStyle = (step) =>
@@ -23,6 +24,8 @@ export function PrTrackerDemo() {
   const [dept, setDept] = useState('ทั้งหมด')
   const [selected, setSelected] = useState(prSeed[0].no)
   const [busy, setBusy] = useState(false)
+  const [mode, setMode] = useState('create')
+  const [round, setRound] = useState(0)
 
   const list = useMemo(
     () =>
@@ -63,11 +66,45 @@ export function PrTrackerDemo() {
     setSelected(prSeed[0].no)
     setQuery('')
     setDept('ทั้งหมด')
+    setMode('create')
+    setRound((r) => r + 1)
+  }
+
+  const nextNo = `PR-D6905/0${32 + prs.length - prSeed.length}`
+  const created = (newPr) => {
+    setPrs((all) => [newPr, ...all])
+    setSelected(newPr.no)
+    setQuery('')
+    setDept('ทั้งหมด')
+    setMode('track')
+    setRound((r) => r + 1)
   }
 
   return (
     <DemoFrame url="pr-tracking" onReset={reset}>
-      <h4 className="text-lg font-bold mb-1">📄 ติดตามสถานะใบ PR</h4>
+      <div className="flex flex-wrap gap-2 mb-4">
+        {[
+          ['create', '🛒 สร้างใบขอซื้อ (PR → PO)'],
+          ['track', '📄 ติดตามสถานะใบ PR'],
+        ].map(([id, label]) => (
+          <button
+            key={id}
+            type="button"
+            onClick={() => setMode(id)}
+            className={`px-4 py-2 rounded-lg text-sm font-medium border ${mode === id ? 'bg-slate-800 border-slate-800 text-white' : 'bg-white border-slate-200 text-slate-600 hover:border-slate-300'}`}
+          >
+            {label}
+          </button>
+        ))}
+      </div>
+
+      {mode === 'create' ? (
+        <>
+          <p className="text-xs text-slate-500 mb-3">เลือกสินค้าลงตะกร้า ให้จัดซื้อเทียบราคา 3 Supplier แล้วส่งอนุมัติตามวงเงิน เมื่ออนุมัติครบ ใบจะไปต่อที่หน้าติดตามสถานะเพื่อส่งเข้า ERP</p>
+          <PrCreatePanel key={round} nextNo={nextNo} onDone={created} />
+        </>
+      ) : (
+      <>
       <p className="text-xs text-slate-500 mb-4">ตรวจสอบความคืบหน้าของใบขอซื้อ แยกตามแผนก — คลิกรายการเพื่อดูรายละเอียดและกดดำเนินการขั้นถัดไป</p>
 
       <div className="flex flex-col sm:flex-row gap-2 mb-4">
@@ -215,6 +252,8 @@ export function PrTrackerDemo() {
           </div>
         )}
       </div>
+      </>
+      )}
     </DemoFrame>
   )
 }

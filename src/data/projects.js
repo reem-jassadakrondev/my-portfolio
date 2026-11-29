@@ -49,20 +49,20 @@ export const projects = [
       ]
     },
     impact: {
-      en: "Built as a sales demo for shop owners — try it with owner PIN 1234. Data is stored in your browser only.",
-      th: "ทำเป็น Demo สำหรับนำเสนอเจ้าของร้าน — ลองได้ด้วยรหัสเจ้าของร้าน 1234 ข้อมูลเก็บในเบราว์เซอร์ของคุณเท่านั้น"
+      en: "A ready-to-sell system for shop owners — try it with owner PIN 1234. Demo data is stored in your browser only.",
+      th: "ระบบพร้อมขายสำหรับเจ้าของร้าน — ลองได้ด้วยรหัสเจ้าของร้าน 1234 ข้อมูลใน Demo เก็บในเบราว์เซอร์ของคุณเท่านั้น"
     },
-    techStack: ["React 19", "Vite", "Tailwind CSS 4", "PromptPay QR", "localStorage"],
+    techStack: ["React 19", "Vite", "Tailwind CSS 4", "Supabase", "PromptPay QR"],
     image: "/images/demos/massage-pos.png",
-    liveUrl: "/demos/massage-pos/",
-    githubUrl: "https://github.com/reem-jassadakrondev/massage-pos",
+    liveUrl: "/demos/massage-pos/index.html",
+    githubUrl: null,
     demoPin: "1234"
   },
   {
     id: 8,
     slug: "reyours-experience-builder",
     category: "live-demo",
-    featured: true,
+    featured: false,
     nda: false,
     status: "wip",
     year: 2026,
@@ -110,7 +110,7 @@ export const projects = [
     },
     techStack: ["React", "TypeScript", "Zustand", "Framer Motion", "Tailwind CSS", "Zod"],
     image: "/images/demos/reyours.png",
-    liveUrl: "/demos/reyours/#/demo",
+    liveUrl: "/demos/reyours/index.html#/demo",
     githubUrl: null
   },
   {
@@ -184,7 +184,7 @@ export const projects = [
     nda: true,
     status: "live",
     year: "2021–26",
-    name: { en: "Steel Production Tracking", th: "ระบบจัดการการผลิตเหล็ก" },
+    name: { en: "Production Tracking", th: "ระบบจัดการการผลิต" },
     type: { en: "Manufacturing / Shop-floor System", th: "ระบบการผลิต / หน้างานโรงงาน" },
     role: { en: "Lead developer & module owner", th: "ผู้พัฒนาหลักและเจ้าของระบบ" },
     domain: { en: "Manufacturing", th: "การผลิต" },
@@ -376,7 +376,9 @@ export const projects = [
       en: "Requisitions are tracked from request to issue, and stock movements reach the ERP without re-keying.",
       th: "ติดตามการเบิกได้ตั้งแต่ขอจนจ่ายของ และความเคลื่อนไหวสต็อกเข้า ERP โดยไม่ต้องคีย์ซ้ำ"
     },
-    techStack: ["Laravel 8", "PHP", "SQL Server", "Blade", "ERP API"]
+    techStack: ["Laravel 8", "PHP", "SQL Server", "Blade", "ERP API"],
+    mockKey: "store-req",
+    demoKey: "store-req"
   },
   {
     id: 11,
@@ -410,7 +412,9 @@ export const projects = [
       en: "Used daily company-wide; 77 routes in one module.",
       th: "ใช้งานทุกวันทั้งบริษัท มี 77 routes ในโมดูลเดียว"
     },
-    techStack: ["Laravel 8", "PHP", "SQL Server", "Blade"]
+    techStack: ["Laravel 8", "PHP", "SQL Server", "Blade"],
+    mockKey: "hr-ot",
+    demoKey: "leave-ot"
   },
   {
     id: 4,
@@ -445,13 +449,68 @@ export const projects = [
       th: "ทีมติดตั้งและโฟร์แมนใช้งานทุกวัน"
     },
     techStack: ["Laravel 8", "PHP", "SQL Server", "Blade"],
-    mockKey: "field-install"
+    mockKey: "field-install",
+    demoKey: "field-install"
+  },
+  {
+    id: 12,
+    slug: "maintenance-repair-system",
+    category: "case-study",
+    featured: true,
+    nda: true,
+    status: "live",
+    year: "2021–26",
+    name: { en: "Maintenance & Repair Requests", th: "ระบบแจ้งซ่อมและซ่อมบำรุง" },
+    type: { en: "Maintenance / Facilities", th: "ซ่อมบำรุง / อาคารและเครื่องจักร" },
+    role: { en: "Full stack developer", th: "Full Stack Developer" },
+    domain: { en: "Maintenance", th: "ซ่อมบำรุง" },
+    shortDescription: {
+      en: "Staff report a broken asset, a supervisor approves, the repair team takes the job, works it and closes it with the cause — every step time-stamped.",
+      th: "พนักงานแจ้งซ่อมจากทะเบียนทรัพย์สิน หัวหน้าอนุมัติ ทีมช่างรับงาน ซ่อม และปิดงานพร้อมบันทึกสาเหตุ ทุกขั้นตอนมีเวลาบันทึกไว้"
+    },
+    problem: {
+      en: "Repair requests came by phone and chat, so jobs were forgotten, nobody knew who was fixing what, and there was no repair history per machine.",
+      th: "การแจ้งซ่อมมาทางโทรศัพท์และแชท งานตกหล่น ไม่รู้ว่าใครกำลังซ่อมอะไร และไม่มีประวัติการซ่อมของแต่ละเครื่อง"
+    },
+    solution: {
+      en: "One request form linked to the asset registry, an approval step, a repair job board for technicians and a full status history.",
+      th: "ฟอร์มแจ้งซ่อมเดียวที่ผูกกับทะเบียนทรัพย์สิน มีขั้นตอนอนุมัติ กระดานงานสำหรับช่าง และประวัติสถานะครบทุกขั้น"
+    },
+    features: {
+      en: [
+        "Repair request linked to the asset registry",
+        "Supervisor approve / reject",
+        "Repair team receives, starts and completes jobs",
+        "Assign technicians per job",
+        "Forward to an outside contractor or mark as cannot repair",
+        "Reopen closed jobs",
+        "Comments and photo attachments",
+        "Printable repair job sheet"
+      ],
+      th: [
+        "แจ้งซ่อมโดยเลือกจากทะเบียนทรัพย์สิน",
+        "หัวหน้าอนุมัติ / ไม่อนุมัติ",
+        "ทีมช่างรับงาน เริ่มซ่อม และปิดงาน",
+        "กำหนดช่างผู้รับผิดชอบรายงาน",
+        "ส่งซ่อมภายนอก หรือบันทึกว่าซ่อมไม่ได้",
+        "เปิดงานที่ปิดแล้วใหม่ได้",
+        "คอมเมนต์และแนบรูปภาพ",
+        "พิมพ์ใบงานซ่อม"
+      ]
+    },
+    impact: {
+      en: "Every repair has an owner and a history, so supervisors can see open jobs at a glance.",
+      th: "งานซ่อมทุกงานมีผู้รับผิดชอบและประวัติ หัวหน้าเห็นงานค้างได้ทันที"
+    },
+    techStack: ["Laravel", "PHP", "SQL Server", "Blade"],
+    mockKey: "maint",
+    demoKey: "maint-repair"
   },
   {
     id: 3,
     slug: "barcode-warehouse-system",
     category: "case-study",
-    featured: false,
+    featured: true,
     nda: true,
     status: "live",
     year: "2021–26",
@@ -479,7 +538,9 @@ export const projects = [
       en: "Barcode traceability for warehouse movements, used daily.",
       th: "ตรวจสอบย้อนกลับการเคลื่อนไหวคลังด้วยบาร์โค้ด ใช้งานทุกวัน"
     },
-    techStack: ["Laravel", "PHP", "SQL Server", "Blade", "QR / Barcode"]
+    techStack: ["Laravel", "PHP", "SQL Server", "Blade", "QR / Barcode"],
+    mockKey: "wms",
+    demoKey: "wms-scan"
   },
   {
     id: 5,
@@ -513,6 +574,8 @@ export const projects = [
       en: "Fewer mismatches between order data and export documents.",
       th: "ลดความไม่ตรงกันระหว่างข้อมูลคำสั่งซื้อและเอกสารส่งออก"
     },
-    techStack: ["Laravel", "PHP", "SQL Server", "mPDF"]
+    techStack: ["Laravel", "PHP", "SQL Server", "mPDF"],
+    mockKey: "export",
+    demoKey: "export-docs"
   }
 ]

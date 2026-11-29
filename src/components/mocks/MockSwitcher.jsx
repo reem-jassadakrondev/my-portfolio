@@ -4,6 +4,7 @@ import { FieldInstallation } from './FieldInstallation'
 import { MessagingApproval } from './MessagingApproval'
 import { TransportBidding } from './TransportBidding'
 import { MockChrome, KPITile } from './MockChrome'
+import { TableMock, tableMocks } from './TableMock'
 
 function MockPlaceholder({ title = 'Mock UI', url = 'internal.app' }) {
   return (
@@ -31,6 +32,7 @@ const map = {
 }
 
 export function MockSwitcher({ mockKey, animate = true }) {
+  if (tableMocks[mockKey]) return <TableMock config={tableMocks[mockKey]} animate={animate} />
   const Component = map[mockKey]
   if (!Component) {
     return <MockPlaceholder title={mockKey || 'Coming soon'} />

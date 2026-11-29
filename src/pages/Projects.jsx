@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom'
 import { projects } from '../data/projects'
 import { motion } from 'framer-motion'
 import { ArrowLeft } from 'lucide-react'
+import { CaseDemoLab } from '../sections/CaseDemoLab'
 
 export function Projects() {
   const { t } = useLanguage()
@@ -34,6 +35,15 @@ export function Projects() {
             </h1>
             <p className="text-body-lg text-text-soft max-w-2xl">{t('projects.subtitle')}</p>
           </motion.div>
+        </div>
+      </section>
+
+      {/* Interactive re-creations of every case study that has one */}
+      <section className="pt-section-y-sm md:pt-section-y-md">
+        <div className="container-max">
+          <h2 className="text-2xl md:text-3xl font-semibold tracking-tight text-ink-2 mb-2">{t('projects.labTitle')}</h2>
+          <p className="text-text-soft mb-6 max-w-2xl">{t('projects.labSubtitle')}</p>
+          <CaseDemoLab projects={projects.filter((p) => p.category === 'case-study' && p.demoKey)} />
         </div>
       </section>
 
