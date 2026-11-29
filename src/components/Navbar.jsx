@@ -26,9 +26,13 @@ export function Navbar() {
   // On Home: smooth-scroll to the section. Elsewhere: route to /#id and let Home scroll.
   const goTo = (id) => (e) => {
     e.preventDefault()
+    const wasOpen = open
     setOpen(false)
     if (pathname === '/') {
-      document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' })
+      // Let the mobile menu finish collapsing first, or the browser cancels the smooth scroll
+      const scroll = () => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' })
+      if (wasOpen) setTimeout(scroll, 250)
+      else scroll()
       window.history.replaceState(null, '', `#${id}`)
     } else {
       navigate(`/#${id}`)

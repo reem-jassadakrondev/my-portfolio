@@ -19,10 +19,10 @@ export function LineFloat() {
       transition={{ delay: 0.8 }}
       whileHover={{ y: -3, rotate: -3 }}
       whileTap={{ scale: 0.95 }}
-      className="fixed bottom-5 left-5 md:bottom-8 md:left-8 z-40 inline-flex items-center gap-2 h-12 pl-4 pr-5 rounded-full bg-line-green text-white font-medium shadow-pop"
+      className="fixed bottom-5 left-5 md:bottom-8 md:left-8 z-40 inline-flex items-center justify-center gap-2 h-12 w-12 sm:w-auto sm:pl-4 sm:pr-5 rounded-full bg-line-green text-white font-medium shadow-pop"
     >
       <MessageCircle className="w-5 h-5" />
-      <span className="text-sm">{t('contact.lineFloat')}</span>
+      <span className="hidden sm:inline text-sm">{t('contact.lineFloat')}</span>
     </motion.a>
   )
 }
