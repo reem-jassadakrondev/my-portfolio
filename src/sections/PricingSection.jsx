@@ -13,7 +13,7 @@ export function PricingSection() {
       <div className="container-max">
         <SectionHeading kicker={t('pricing.kicker')} title={t('pricing.title')} subtitle={t('pricing.subtitle')} />
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 pt-3">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 pt-3">
           {tiers.map((tier, i) => (
             <motion.div
               key={tier.name}

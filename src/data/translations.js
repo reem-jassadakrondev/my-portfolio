@@ -60,11 +60,17 @@ export const translations = {
       from: "from",
       tiers: [
         {
-          name: "Fix & extend",
-          price: "3,500",
-          unit: "THB / day",
-          desc: "Your system already exists but needs fixes or new features.",
-          items: ["Bug fixes in PHP / Laravel / React", "New reports & exports", "LINE notifications", "Performance & data clean-up"]
+          name: "Website / Landing page",
+          price: "5,900",
+          unit: "THB",
+          desc: "A page that presents your shop or service, so customers find you and message you right away.",
+          items: [
+            "One page, mobile-friendly",
+            "LINE / call / map buttons",
+            "Free hosting, no monthly fee (domain not included)",
+            "2 revision rounds · delivered in 3–5 days",
+            "4–5 page website from 12,000 THB"
+          ]
         },
         {
           name: "Shop / POS system",
@@ -80,6 +86,13 @@ export const translations = {
           unit: "THB",
           desc: "Custom system for purchasing, stock, repair requests or approvals.",
           items: ["Workflow & multi-level approval", "Connect ERP / Excel / LINE", "User training & handover", "Quote after scoping"]
+        },
+        {
+          name: "Fix & extend",
+          price: "3,500",
+          unit: "THB / day",
+          desc: "Your system already exists but needs fixes or new features.",
+          items: ["Bug fixes in PHP / Laravel / React", "New reports & exports", "LINE notifications", "Performance & data clean-up"]
         },
         {
           name: "Monthly care",
@@ -247,11 +260,17 @@ export const translations = {
       from: "เริ่มต้น",
       tiers: [
         {
-          name: "แก้ไข / เพิ่มฟีเจอร์",
-          price: "3,500",
-          unit: "บาท / วัน",
-          desc: "สำหรับระบบที่มีอยู่แล้ว ต้องการแก้ไขหรือเพิ่มฟีเจอร์",
-          items: ["แก้บั๊ก PHP / Laravel / React", "เพิ่มรายงาน & Export Excel", "แจ้งเตือนผ่าน LINE", "ปรับความเร็ว & เคลียร์ข้อมูล"]
+          name: "เว็บไซต์ / Landing page",
+          price: "5,900",
+          unit: "บาท",
+          desc: "หน้าเว็บแนะนำร้านหรือบริการ ให้ลูกค้าหาเจอและทักหาคุณได้ทันที",
+          items: [
+            "เว็บ 1 หน้า รองรับมือถือ",
+            "ปุ่ม LINE / โทร / แผนที่ร้าน",
+            "ขึ้นเว็บฟรี ไม่มีค่าโฮสติ้งรายเดือน (ไม่รวมค่าโดเมน)",
+            "แก้ไข 2 รอบ · ส่งงานใน 3–5 วัน",
+            "เว็บ 4–5 หน้า เริ่ม 12,000 บาท"
+          ]
         },
         {
           name: "ระบบร้านค้า / POS",
@@ -267,6 +286,13 @@ export const translations = {
           unit: "บาท",
           desc: "ระบบเฉพาะสำหรับจัดซื้อ สต็อก แจ้งซ่อม หรืองานอนุมัติ",
           items: ["Workflow & อนุมัติหลายขั้น", "เชื่อม ERP / Excel / LINE", "สอนใช้งาน & ส่งมอบ", "ประเมินราคาหลังคุยขอบเขต"]
+        },
+        {
+          name: "แก้ไข / เพิ่มฟีเจอร์",
+          price: "3,500",
+          unit: "บาท / วัน",
+          desc: "สำหรับระบบที่มีอยู่แล้ว ต้องการแก้ไขหรือเพิ่มฟีเจอร์",
+          items: ["แก้บั๊ก PHP / Laravel / React", "เพิ่มรายงาน & Export Excel", "แจ้งเตือนผ่าน LINE", "ปรับความเร็ว & เคลียร์ข้อมูล"]
         },
         {
           name: "ดูแลรายเดือน",
