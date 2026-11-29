@@ -6,6 +6,7 @@ import { SectionHeading } from '../components/SectionHeading'
 export function PricingSection() {
   const { t } = useLanguage()
   const tiers = t('pricing.tiers')
+  const lineUrl = t('contact.lineUrl')
 
   return (
     <section id="pricing" className="py-section-y-sm md:py-section-y-md bg-bg-soft border-y border-border-soft">
@@ -52,7 +53,8 @@ export function PricingSection() {
         <div className="mt-10 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
           <p className="text-sm text-text-soft">{t('pricing.note')}</p>
           <a
-            href="#contact"
+            href={lineUrl || '#contact'}
+            {...(lineUrl ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
             className="tilt-hover self-start inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-ink-2 text-bg text-sm font-medium"
           >
             <MessageCircle className="w-4 h-4" />

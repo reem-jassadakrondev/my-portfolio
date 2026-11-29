@@ -6,6 +6,7 @@ import { Footer } from './components/Footer'
 import { ScrollToTop } from './components/ScrollToTop'
 import { ScrollProgress } from './components/ScrollProgress'
 import { BackToTop } from './components/BackToTop'
+import { LineFloat } from './components/LineFloat'
 import { Home } from './pages/Home'
 import { Projects } from './pages/Projects'
 import { ProjectDetail } from './pages/ProjectDetail'
@@ -28,6 +29,7 @@ export default function App() {
         </Routes>
         <Footer />
         <BackToTop />
+        <LineFloat />
       </Router>
       </MotionConfig>
     </LanguageProvider>

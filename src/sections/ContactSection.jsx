@@ -8,6 +8,7 @@ export function ContactSection() {
   const email = t('contact.email')
 
   const info = [
+    ...(lineUrl ? [{ icon: MessageCircle, label: t('contact.lineLabel'), value: t('contact.lineCta'), href: lineUrl, external: true }] : []),
     { icon: Mail, label: t('contact.emailLabel'), value: email, href: `mailto:${email}` },
     { icon: Phone, label: t('contact.phoneLabel'), value: t('contact.phone'), href: `tel:${t('contact.phoneTel')}` },
     { icon: MapPin, label: t('contact.locationLabel'), value: t('contact.location') },
@@ -64,12 +65,12 @@ export function ContactSection() {
 
           <div className="relative">
             <ul className="divide-y divide-bg/10">
-              {info.map(({ icon: Icon, label, value, href }) => (
+              {info.map(({ icon: Icon, label, value, href, external }) => (
                 <li key={label} className="flex items-center gap-4 py-3.5">
                   <Icon className="w-4 h-4 text-accent shrink-0" />
                   <span className="w-24 shrink-0 text-sm text-bg/50">{label}</span>
                   {href ? (
-                    <a href={href} className="text-bg hover:text-accent break-all">{value}</a>
+                    <a href={href} {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})} className="text-bg hover:text-accent break-all">{value}</a>
                   ) : (
                     <span className="text-bg">{value}</span>
                   )}
